@@ -1,14 +1,578 @@
 {
   "categories": [
-    {"id":"bira","title":"Biralar","subtitle":"BİRALAR / BEERS","items":[{"name":"Efes Fıçı 33 cl","price":"220 TL"},{"name":"Efes Fıçı 50 cl","price":"250 TL"},{"name":"Tuzlu Limonlu 50 cl Mex","price":"250 TL"},{"name":"Tekilalı Mexican","price":"290 TL"},{"name":"Tekilalı Hot Mexican","price":"290 TL"},{"name":"50 cl Şişe Bomonti, Efes Malt, Miller, Budweiser, Beck's, Özel Seri","price":"280 TL"},{"name":"50 cl Şişe Amsterdam","price":"300 TL"},{"name":"Corona Şişe","price":"300 TL"}]},
-    {"id":"viski-vodka","title":"Alkollü İçecekler","subtitle":"ALKOLLÜ İÇECEKLER","items":[{"name":"Viski Enerji","price":"360 TL"},{"name":"Vodka Enerji","price":"340 TL"},{"name":"Gin Tonik / Greyfurt","price":"340 TL"},{"name":"Jäger Enerji","price":"350 TL"},{"name":"Şaraplar — Kırmızı / Beyaz","price":"300 TL"},{"name":"Sangria / Sıcak Şarap","price":"340 TL"}]},
-    {"id":"kokteyller","title":"İmza Kokteyller","subtitle":"INTERNATIONAL COCKTAILS","items":[{"name":"Sex on the Beach","price":"300 TL"},{"name":"Alkollü Meyve Kokteyli","price":"300 TL"},{"name":"Mojito, Long Island Ice Tea, Cosmopolitan","price":"380 TL"},{"name":"Piña Colada, White / Black Russian, After Sex","price":"380 TL"},{"name":"Porn Star Martini, Passage No 199, Chocolate Monkey, Hönönö","price":"380 TL"},{"name":"70 cl Şişe Kokteyl","price":"1.900 TL"}]},
-    {"id":"shotlar","title":"Shotlar","subtitle":"SHOTS","items":[{"name":"Tekila Shot","price":"140 TL"},{"name":"Tekila — 5'li / 8'li / 12'li","price":"650 / 980 / 1.400 TL"},{"name":"Jäger Shot","price":"150 TL"},{"name":"Jäger — 5'li / 8'li / 12'li","price":"700 / 1.100 / 1.500 TL"},{"name":"B52","price":"150 TL"},{"name":"Burning Lips","price":"150 TL"}]},
-    {"id":"sicak-soguk","title":"Sıcak & Soğuk","subtitle":"COFFEE / HOT DRINKS","items":[{"name":"Ice Americano / Ice Latte","price":"200 TL"},{"name":"Ice Chocolate Mocha, Ice Caramel Latte, Ice White Mocha","price":"240 TL"},{"name":"Demleme Çay","price":"80 TL"},{"name":"Sallama Bitki Çayı","price":"120 TL"},{"name":"Turkish Coffee","price":"150 TL"},{"name":"Latte / Cappuccino","price":"220 TL"},{"name":"Americano / Nescafé","price":"200 TL"},{"name":"Hot Chocolate / Sahlep","price":"280 TL"}]},
-    {"id":"soft-drinks","title":"Soft Drinks","subtitle":"ALKOLSÜZ İÇECEKLER","items":[{"name":"Su","price":"80 TL"},{"name":"Soda","price":"120 TL"},{"name":"Churchill","price":"180 TL"},{"name":"Cola / Fanta / Sprite / Ice Tea","price":"180 TL"},{"name":"Limonata / Fresh Orange Juice","price":"190 TL"},{"name":"Red Bull Enerji","price":"250 TL"},{"name":"Alkolsüz Kokteyller","price":"320 TL"}]},
-    {"id":"aperatifler","title":"Aperatifler","subtitle":"BAR APARATİFLERİ","items":[{"name":"Karışık Tost + Cips","price":"280 TL"},{"name":"8'li Soğan Halkası / 8'li Sigara Böreği","price":"180 TL"},{"name":"8'li Nugget","price":"200 TL"},{"name":"Bira Tabağı","price":"480 TL"},{"name":"Patates Tabağı / Çerez Tabağı","price":"260 / 250 TL"},{"name":"Meyve Tabağı / Peynir Tabağı","price":"350 / 300 TL"},{"name":"Fıstık, Ruffles, Çikolata","price":"150 TL"}]},
-    {"id":"hamburgerler","title":"Hamburgerler","subtitle":"+ CİPS VE TURŞU","items":[{"name":"Hamburger / Cheese Burger","price":"390 TL"},{"name":"Chicken Cheese Burger","price":"390 TL"},{"name":"Rutt Burger","price":"450 TL"},{"name":"Smoke Burger","price":"450 TL"},{"name":"Fettuccine Alfredo Makarna","price":"480 TL"},{"name":"Sezar / Chicken / Hellim Salata","price":"280 TL"},{"name":"Brownie / Cheesecake / Tiramisu","price":"200 TL"},{"name":"Kızarmış Dondurma","price":"250 TL"}]},
-    {"id":"tavuk-yemekleri","title":"Tavuk Yemekleri","subtitle":"PİLAV + SALATA + CİPS","items":[{"name":"Kremalı Mantarlı Tavuk","price":"450 TL"},{"name":"Izgara Tavuk","price":"450 TL"},{"name":"Kremalı Mantarlı Şnitzel","price":"450 TL"},{"name":"Tavuk Dolma","price":"490 TL"},{"name":"Crispy Çıtır Tavuk + Cips","price":"390 TL"}]},
-    {"id":"nargile","title":"Nargile","subtitle":"NARGİLE / SISHAA","items":[{"name":"Nargile","price":"600 TL"},{"name":"Şişe ve localar için fiyat bilgisi","price":"İletişime geçin"}]}
+    {
+      "id": "bira",
+      "title": "Biralar",
+      "subtitle": "BİRA / BEERS",
+      "items": [
+        {
+          "name": "Efes Fıçı 33 cl",
+          "price": "250 TL"
+        },
+        {
+          "name": "Efes Fıçı 50 cl",
+          "price": "280 TL"
+        },
+        {
+          "name": "Tuzlu Limonlu 50 cl Mex",
+          "price": "280 TL"
+        },
+        {
+          "name": "Tekilalı Mexican",
+          "price": "330 TL"
+        },
+        {
+          "name": "Tekilalı Hot Mexican",
+          "price": "330 TL"
+        },
+        {
+          "name": "Bomonti 50 cl Şişe",
+          "price": "300 TL"
+        },
+        {
+          "name": "Efes Malt 50 cl Şişe",
+          "price": "290 TL"
+        },
+        {
+          "name": "Miller Şişe",
+          "price": "300 TL"
+        },
+        {
+          "name": "Budweiser Şişe",
+          "price": "300 TL"
+        },
+        {
+          "name": "Becks Şişe",
+          "price": "300 TL"
+        },
+        {
+          "name": "Özel Seri 50 cl Şişe",
+          "price": "290 TL"
+        },
+        {
+          "name": "Amsterdam 50 cl Şişe",
+          "price": "350 TL"
+        },
+        {
+          "name": "Corona Şişe",
+          "price": "350 TL"
+        }
+      ]
+    },
+    {
+      "id": "viski",
+      "title": "Viski / Whiskey",
+      "subtitle": "+ ENERJİ / COLA",
+      "items": [
+        {
+          "name": "Jack Daniels",
+          "price": "390 TL"
+        },
+        {
+          "name": "Chivas Regal",
+          "price": "390 TL"
+        },
+        {
+          "name": "Black Label",
+          "price": "390 TL"
+        },
+        {
+          "name": "Balantines",
+          "price": "380 TL"
+        },
+        {
+          "name": "Red Label",
+          "price": "380 TL"
+        },
+        {
+          "name": "Jameson",
+          "price": "390 TL"
+        },
+        {
+          "name": "35 cl Viski · Meyva/çerez ve 4 enerji dahil",
+          "price": "3.500 TL"
+        },
+        {
+          "name": "75 cl Viski · Meyva/çerez ve 4 enerji dahil",
+          "price": "6.000 TL"
+        }
+      ]
+    },
+    {
+      "id": "vodka-gin",
+      "title": "Vodka / Gin",
+      "subtitle": "GREYFURT / SODA · ENERJİ / COLA",
+      "items": [
+        {
+          "name": "Gordon · Greyfurt / Soda",
+          "price": "380 TL"
+        },
+        {
+          "name": "Beefeater · Greyfurt / Soda",
+          "price": "380 TL"
+        },
+        {
+          "name": "Hendricks · Greyfurt / Soda",
+          "price": "400 TL"
+        },
+        {
+          "name": "Balantines · Greyfurt / Soda",
+          "price": "380 TL"
+        },
+        {
+          "name": "Absolut · Enerji / Cola",
+          "price": "380 TL"
+        },
+        {
+          "name": "Smirnoff · Enerji / Cola",
+          "price": "380 TL"
+        },
+        {
+          "name": "35 cl Vodka/Gin · Meyva/çerez ve 4 enerji dahil",
+          "price": "3.500 TL"
+        },
+        {
+          "name": "75 cl Vodka/Gin · Meyva/çerez ve 4 enerji dahil",
+          "price": "6.000 TL"
+        }
+      ]
+    },
+    {
+      "id": "shotlar",
+      "title": "Shotlar",
+      "subtitle": "SHOTS",
+      "items": [
+        {
+          "name": "Tekila Shot",
+          "price": "150 TL"
+        },
+        {
+          "name": "5’li Tekila",
+          "price": "700 TL"
+        },
+        {
+          "name": "8’li Tekila",
+          "price": "1.100 TL"
+        },
+        {
+          "name": "12’li Tekila",
+          "price": "1.700 TL"
+        },
+        {
+          "name": "Jager Shot",
+          "price": "200 TL"
+        },
+        {
+          "name": "Baileys Shot",
+          "price": "200 TL"
+        },
+        {
+          "name": "B-52 Shot",
+          "price": "200 TL"
+        }
+      ]
+    },
+    {
+      "id": "kokteyller",
+      "title": "Kokteyl",
+      "subtitle": "INTERNATIONAL COCKTAILS",
+      "items": [
+        {
+          "name": "Sex on the Beach",
+          "price": "350 TL"
+        },
+        {
+          "name": "Alkollü Meyva Kokteyli",
+          "price": "350 TL"
+        },
+        {
+          "name": "Mojito",
+          "price": "450 TL"
+        },
+        {
+          "name": "Long Island Iced Tea",
+          "price": "450 TL"
+        },
+        {
+          "name": "Cosmopolitan",
+          "price": "450 TL"
+        },
+        {
+          "name": "Pina Colada",
+          "price": "450 TL"
+        },
+        {
+          "name": "White / Black Russian",
+          "price": "450 TL"
+        },
+        {
+          "name": "After Sex",
+          "price": "450 TL"
+        },
+        {
+          "name": "Porn Star Martini",
+          "price": "450 TL"
+        },
+        {
+          "name": "Passage No 199",
+          "price": "450 TL"
+        },
+        {
+          "name": "Chocolate Monkey",
+          "price": "450 TL"
+        },
+        {
+          "name": "Hönönö",
+          "price": "450 TL"
+        },
+        {
+          "name": "70 cl Şişe Kokteyl",
+          "price": "1.900 TL"
+        }
+      ]
+    },
+    {
+      "id": "likorler",
+      "title": "Likörler",
+      "subtitle": "LIQUEURS & WINE",
+      "items": [
+        {
+          "name": "Jager Master Enerji",
+          "price": "400 TL"
+        },
+        {
+          "name": "Baileys",
+          "price": "400 TL"
+        },
+        {
+          "name": "Bacardi",
+          "price": "400 TL"
+        },
+        {
+          "name": "Malibu",
+          "price": "400 TL"
+        },
+        {
+          "name": "Martini",
+          "price": "400 TL"
+        },
+        {
+          "name": "Archers",
+          "price": "400 TL"
+        },
+        {
+          "name": "Kırmızı / Beyaz Şarap",
+          "price": "350 TL"
+        },
+        {
+          "name": "Red / White Wine",
+          "price": "350 TL"
+        },
+        {
+          "name": "Sangria",
+          "price": "450 TL"
+        }
+      ]
+    },
+    {
+      "id": "cold-coffees",
+      "title": "Cold Coffees",
+      "subtitle": "SOĞUK KAHVELER",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": "220 TL"
+        },
+        {
+          "name": "Americano",
+          "price": "280 TL"
+        },
+        {
+          "name": "Latte",
+          "price": "280 TL"
+        },
+        {
+          "name": "Caramel Latte",
+          "price": "280 TL"
+        },
+        {
+          "name": "Cappuccino",
+          "price": "280 TL"
+        },
+        {
+          "name": "Mocca",
+          "price": "280 TL"
+        },
+        {
+          "name": "White Mocca",
+          "price": "280 TL"
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "title": "Hot Drink",
+      "subtitle": "SICAK İÇECEKLER",
+      "items": [
+        {
+          "name": "Çay",
+          "price": "80 TL"
+        },
+        {
+          "name": "Sallama Bitki Çayı",
+          "price": "180 TL"
+        },
+        {
+          "name": "Turkish Coffee",
+          "price": "150 TL"
+        },
+        {
+          "name": "Latte / Cappucino",
+          "price": "280 TL"
+        },
+        {
+          "name": "Amaricano",
+          "price": "280 TL"
+        },
+        {
+          "name": "Nescafe",
+          "price": "260 TL"
+        },
+        {
+          "name": "Sıcak Çikolata",
+          "price": "280 TL"
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "title": "Soft Drink",
+      "subtitle": "ALKOLSÜZ İÇECEKLER",
+      "items": [
+        {
+          "name": "Su",
+          "price": "100 TL"
+        },
+        {
+          "name": "Soda",
+          "price": "180 TL"
+        },
+        {
+          "name": "Churchill",
+          "price": "200 TL"
+        },
+        {
+          "name": "Cola / Fanta / Sprite",
+          "price": "250 TL"
+        },
+        {
+          "name": "Limonata",
+          "price": "280 TL"
+        },
+        {
+          "name": "Taze Portakal Suyu",
+          "price": "280 TL"
+        },
+        {
+          "name": "Redbul",
+          "price": "280 TL"
+        }
+      ]
+    },
+    {
+      "id": "alkolsuz-kokteyl",
+      "title": "Alkolsüz Kokteyl",
+      "subtitle": "NON-ALCOHOLIC COCKTAILS",
+      "items": [
+        {
+          "name": "Milkshake",
+          "price": "320 TL"
+        },
+        {
+          "name": "Frozen",
+          "price": "320 TL"
+        },
+        {
+          "name": "Smoothie",
+          "price": "320 TL"
+        },
+        {
+          "name": "Alkolsüz Kokteyl",
+          "price": "280 TL"
+        },
+        {
+          "name": "Alkolsüz Mojito",
+          "price": "320 TL"
+        }
+      ]
+    },
+    {
+      "id": "hamburgerler",
+      "title": "Hamburger + Cips",
+      "subtitle": "HAMBURGER + CİPS",
+      "items": [
+        {
+          "name": "Hamburger",
+          "price": "350 TL"
+        },
+        {
+          "name": "Cheese Burger",
+          "price": "380 TL"
+        },
+        {
+          "name": "Chiken Burger",
+          "price": "350 TL"
+        },
+        {
+          "name": "Rutt Burger",
+          "price": "400 TL",
+          "description": "Mantar ve karamelize soğan"
+        },
+        {
+          "name": "Smoke Burger",
+          "price": "450 TL",
+          "description": "Mantar, karamelize soğan, jambon"
+        }
+      ]
+    },
+    {
+      "id": "makarnalar",
+      "title": "Makarnalar",
+      "subtitle": "PASTA",
+      "items": [
+        {
+          "name": "Fettuccini Alfredo",
+          "price": "420 TL"
+        },
+        {
+          "name": "Köri Soslu Penne",
+          "price": "420 TL"
+        }
+      ]
+    },
+    {
+      "id": "tavuk-yemekleri",
+      "title": "Tavuk Yemekleri",
+      "subtitle": "PİLAV / SALATA / CİPS",
+      "items": [
+        {
+          "name": "Kremalı mantarlı tavuk",
+          "price": "450 TL"
+        },
+        {
+          "name": "Izgara Tavuk",
+          "price": "420 TL"
+        },
+        {
+          "name": "Kremalı Mantarlı Şinitzel",
+          "price": "420 TL"
+        },
+        {
+          "name": "Tavuk Dolma",
+          "price": "480 TL"
+        },
+        {
+          "name": "Crispy Çıtır Tavuk",
+          "price": "390 TL"
+        }
+      ]
+    },
+    {
+      "id": "aperatifler",
+      "title": "Aperatifler",
+      "subtitle": "SNACKS",
+      "items": [
+        {
+          "name": "Karışık Tost + Cips",
+          "price": "320 TL"
+        },
+        {
+          "name": "12’li Soğan Halkası",
+          "price": "220 TL"
+        },
+        {
+          "name": "12’li Sigara Böreği",
+          "price": "220 TL"
+        },
+        {
+          "name": "8’li Nugget",
+          "price": "220 TL"
+        },
+        {
+          "name": "Bira Tabağı · 2 kişilik",
+          "price": "560 TL",
+          "description": "Salam, sucuk, sosis, sigara böreği, nugget, cips, hellim, turşu"
+        }
+      ]
+    },
+    {
+      "id": "bar-aperatifleri",
+      "title": "Bar Aperatifleri",
+      "subtitle": "BAR SNACKS",
+      "items": [
+        {
+          "name": "Bira Tabağı",
+          "price": "560 TL"
+        },
+        {
+          "name": "Patates Tabağı",
+          "price": "320 TL"
+        },
+        {
+          "name": "Meyva Tabağı",
+          "price": "450 TL"
+        },
+        {
+          "name": "Çerez Tabağı",
+          "price": "350 TL"
+        },
+        {
+          "name": "Peynir Tabağı",
+          "price": "450 TL"
+        },
+        {
+          "name": "Fıstık",
+          "price": "200 TL"
+        },
+        {
+          "name": "Ruffles",
+          "price": "200 TL"
+        },
+        {
+          "name": "Çikolata",
+          "price": "200 TL"
+        }
+      ]
+    },
+    {
+      "id": "tatlilar",
+      "title": "Tatlılar",
+      "subtitle": "DESSERTS",
+      "items": [
+        {
+          "name": "Cheesecake",
+          "price": "320 TL"
+        },
+        {
+          "name": "Brownie",
+          "price": "320 TL"
+        },
+        {
+          "name": "Kızarmış Dondurma",
+          "price": "420 TL"
+        }
+      ]
+    },
+    {
+      "id": "nargile",
+      "title": "Nargile / Shisha",
+      "subtitle": "PREMIUM",
+      "items": [
+        {
+          "name": "Premium Nargile",
+          "price": "750 TL"
+        }
+      ]
+    }
   ]
 }
